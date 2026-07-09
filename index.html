@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phoenix Competitions — design system test</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><img src="logo-phoenix.png" alt="Phoenix Competitions logo"><span>Phoenix Competitions</span></div>
+    <nav class="nav-links">
+      <a href="#draws">Live draws</a><a href="#winners">Winners</a><a href="#how-it-works">How it works</a>
+      <button class="btn btn-primary" data-scroll-target="#draws">Enter now <span>&rarr;</span></button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="eyebrow" style="color:var(--gold-400)">The home of unmissable prize draws</p>
+    <h1>Win the dream.<br><span class="gold">Your turn starts here.</span></h1>
+    <p class="sub">Unmissable prize draws with fair, capped odds. Dream cars, instant wins and life-changing cash — all just an entry away.</p>
+    <div class="hero-cta">
+      <button class="btn btn-primary btn-lg" data-scroll-target="#draws">Enter this week's draw <span>&rarr;</span></button>
+      <button class="btn btn-dark btn-lg" style="background:var(--char-700)" data-scroll-target="#winners">See past winners</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">1.2M+</div><div class="lbl">entries placed</div></div>
+      <div class="stat"><div class="num">48h</div><div class="lbl">winners paid</div></div>
+      <div class="stat"><div class="num">4.9&#9733;</div><div class="lbl">rated by players</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="draws">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Live now</p>
+      <h2>This week's prize draws</h2>
+      <p>Fair odds. Real winners. Real prizes.</p>
+    </div>
+    <div class="grid">
+
+      <article class="card interactive">
+        <div class="thumb g1 has-photo">
+          <img src="images/Tuned Car.jpg" alt="Fully modified show car with LED underglow" loading="lazy">
+          <div class="top">
+            <span class="badge badge-urgent"><span class="dot"></span>Closing soon</span>
+            <span class="chip" data-countdown="2026-07-09T20:00:00"></span>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Fully Modified Show Car</h3>
+          <p class="subtitle">Or £18,000 tax-free cash</p>
+          <div class="meter">
+            <div class="track"><div class="fill" data-value="928" data-max="1000"></div></div>
+            <div class="meta"><span>928 / 1,000 sold</span><span>92%</span></div>
+          </div>
+          <div class="foot">
+            <div class="price"><span class="amt">£4.99</span> <span class="per">/ ticket</span></div>
+            <button class="btn btn-primary js-demo-cta">Enter now <span>&rarr;</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card interactive">
+        <div class="thumb g2 has-photo">
+          <img src="images/win-25000-cash.jpg" alt="Fanned stack of £20 notes" loading="lazy">
+          <div class="top">
+            <span class="badge badge-gold">Instant win</span>
+            <span class="chip" data-countdown="2026-07-10T18:00:00"></span>
+          </div>
+        </div>
+        <div class="body">
+          <h3>£25,000 tax-free cash</h3>
+          <p class="subtitle">5 winners guaranteed</p>
+          <div class="meter">
+            <div class="track"><div class="fill" data-value="1284" data-max="2000"></div></div>
+            <div class="meta"><span>1,284 / 2,000 sold</span><span>64%</span></div>
+          </div>
+          <div class="foot">
+            <div class="price"><span class="amt">£0.99</span> <span class="per">/ ticket</span></div>
+            <button class="btn btn-primary js-demo-cta">Enter now <span>&rarr;</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card interactive">
+        <div class="thumb g3 has-photo fit-contain">
+          <img src="images/Rolex Submariner.jpg" alt="Rolex Submariner with green dial and bezel" loading="lazy">
+          <div class="top">
+            <span class="badge badge-neutral">New draw</span>
+            <span class="chip" data-countdown="2026-07-12T12:00:00"></span>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Rolex Submariner</h3>
+          <p class="subtitle">Or £9,500 tax-free cash</p>
+          <div class="meter">
+            <div class="track"><div class="fill" data-value="560" data-max="2000"></div></div>
+            <div class="meta"><span>560 / 2,000 sold</span><span>28%</span></div>
+          </div>
+          <div class="foot">
+            <div class="price"><span class="amt">£0.49</span> <span class="per">/ ticket</span></div>
+            <button class="btn btn-primary js-demo-cta">Enter now <span>&rarr;</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="block how" id="how-it-works">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Simple &amp; transparent</p>
+      <h2>How it works</h2>
+      <p>Every winner is drawn live on video — no smoke, no mirrors.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h4>Pick your draw</h4><p>Choose a prize and answer one simple question to enter. Free postal entry is always available.</p></div>
+      <div class="step"><div class="n">2</div><h4>Grab your tickets</h4><p>Buy as many as you like while they last. Odds are capped and shown up front — always.</p></div>
+      <div class="step"><div class="n">3</div><h4>Watch the draw</h4><p>Winners are drawn live on video and paid within 48 hours. Real people, real prizes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="winners">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Recently paid out</p>
+      <h2>Real winners this month</h2>
+    </div>
+    <div class="winners">
+      <div class="winner"><div class="av"></div><div><div class="who">Sarah M. <span style="color:var(--char-400);font-weight:400">· Leeds</span></div><div class="prize">Won a BMW M4 · <span style="color:var(--green-600);font-weight:700">Paid in 48h</span></div></div></div>
+      <div class="winner"><div class="av"></div><div><div class="who">James T. <span style="color:var(--char-400);font-weight:400">· Bristol</span></div><div class="prize">Won £25,000 cash · <span style="color:var(--green-600);font-weight:700">Paid in 48h</span></div></div></div>
+      <div class="winner"><div class="av"></div><div><div class="who">Priya K. <span style="color:var(--char-400);font-weight:400">· Manchester</span></div><div class="prize">Won a Rolex · <span style="color:var(--green-600);font-weight:700">Paid in 48h</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand"><img src="logo-phoenix.png" alt="Phoenix Competitions logo" style="height:36px"><span style="font-family:var(--font-display);font-weight:800;color:var(--cream-50);font-size:1.1rem">Phoenix Competitions</span></div>
+        <p>Fair odds. Real winners. Real prizes. Your turn starts here.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col"><h5>Draws</h5><a href="#draws">Live draws</a><a href="#" class="js-coming-soon">Instant wins</a><a href="#" class="js-coming-soon">Cars</a><a href="#" class="js-coming-soon">Cash</a></div>
+        <div class="foot-col"><h5>Company</h5><a href="#how-it-works">How it works</a><a href="#winners">Winners</a><a href="#" class="js-coming-soon">About us</a><a href="#" class="js-coming-soon">Contact</a></div>
+        <div class="foot-col"><h5>Support</h5><a href="#" class="js-coming-soon">FAQs</a><a href="#" class="js-coming-soon">Free postal entry</a><a href="#" class="js-coming-soon">Terms</a><a href="#" class="js-coming-soon">Privacy</a></div>
+      </div>
+    </div>
+    <div class="compliance">
+      <div class="tags">
+        <span class="age">18+</span>
+        <span>· Free postal entry available · Play responsibly · <a href="https://www.begambleaware.org" target="_blank" rel="noopener" style="color:var(--gold-400)">BeGambleAware.org</a></span>
+      </div>
+      <div>© 2026 Phoenix Competitions. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
